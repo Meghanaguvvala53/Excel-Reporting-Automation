@@ -114,5 +114,5 @@ Python, Pandas, OpenPyXL, smtplib, schedule
 <br/>
 
 <p align="center">
-  <sub>MIT license &nbsp;·&nbsp; sample data is fully synthetic</sub>
+  <sub>MIT license &nbsp;</sub>
 </p>

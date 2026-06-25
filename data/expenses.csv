@@ -1,0 +1,433 @@
+expense_id,date,department,category,amount,approved
+E00001,2024-01-01,Sales,Salaries,58325.73,Yes
+E00002,2024-01-01,Sales,Software,4400.53,Yes
+E00003,2024-01-01,Sales,Travel,3635.38,Yes
+E00004,2024-01-01,Sales,Marketing Spend,10632.95,Yes
+E00005,2024-01-01,Sales,Office,1885.22,Yes
+E00006,2024-01-01,Sales,Legal,3007.9,Yes
+E00007,2024-01-01,Marketing,Salaries,46090.94,Yes
+E00008,2024-01-01,Marketing,Software,3255.66,Yes
+E00009,2024-01-01,Marketing,Travel,2714.57,Yes
+E00010,2024-01-01,Marketing,Marketing Spend,9284.53,Yes
+E00011,2024-01-01,Marketing,Office,1679.61,Yes
+E00012,2024-01-01,Marketing,Legal,2321.6,Yes
+E00013,2024-01-01,Engineering,Salaries,79903.9,Yes
+E00014,2024-01-01,Engineering,Software,4974.61,Yes
+E00015,2024-01-01,Engineering,Travel,3536.0,Yes
+E00016,2024-01-01,Engineering,Marketing Spend,14287.48,Yes
+E00017,2024-01-01,Engineering,Office,2334.01,Yes
+E00018,2024-01-01,Engineering,Legal,3114.44,Yes
+E00019,2024-01-01,Operations,Salaries,38579.23,Yes
+E00020,2024-01-01,Operations,Software,2928.03,Yes
+E00021,2024-01-01,Operations,Travel,2181.91,Yes
+E00022,2024-01-01,Operations,Marketing Spend,6409.17,Yes
+E00023,2024-01-01,Operations,Office,1327.11,Yes
+E00024,2024-01-01,Operations,Legal,1674.64,Yes
+E00025,2024-01-01,Finance,Salaries,30900.71,Yes
+E00026,2024-01-01,Finance,Software,1855.4,Yes
+E00027,2024-01-01,Finance,Travel,1877.1,Yes
+E00028,2024-01-01,Finance,Marketing Spend,6139.52,Yes
+E00029,2024-01-01,Finance,Office,1080.17,Yes
+E00030,2024-01-01,Finance,Legal,1366.4,Yes
+E00031,2024-01-01,HR,Salaries,24636.83,Yes
+E00032,2024-01-01,HR,Software,1669.79,Yes
+E00033,2024-01-01,HR,Travel,1547.59,Yes
+E00034,2024-01-01,HR,Marketing Spend,4297.47,Yes
+E00035,2024-01-01,HR,Office,886.01,Yes
+E00036,2024-01-01,HR,Legal,1313.49,Yes
+E00037,2024-02-01,Sales,Salaries,70322.69,Yes
+E00038,2024-02-01,Sales,Software,4535.15,Yes
+E00039,2024-02-01,Sales,Travel,3532.21,Yes
+E00040,2024-02-01,Sales,Marketing Spend,10790.39,Yes
+E00041,2024-02-01,Sales,Office,2084.57,Yes
+E00042,2024-02-01,Sales,Legal,2948.74,Yes
+E00043,2024-02-01,Marketing,Salaries,45324.04,Yes
+E00044,2024-02-01,Marketing,Software,3632.8,Yes
+E00045,2024-02-01,Marketing,Travel,2912.82,Yes
+E00046,2024-02-01,Marketing,Marketing Spend,8428.73,Yes
+E00047,2024-02-01,Marketing,Office,1792.13,Yes
+E00048,2024-02-01,Marketing,Legal,2062.33,Yes
+E00049,2024-02-01,Engineering,Salaries,65267.8,Yes
+E00050,2024-02-01,Engineering,Software,4583.67,Yes
+E00051,2024-02-01,Engineering,Travel,3857.58,Yes
+E00052,2024-02-01,Engineering,Marketing Spend,11468.66,Yes
+E00053,2024-02-01,Engineering,Office,2595.39,Yes
+E00054,2024-02-01,Engineering,Legal,3502.8,Yes
+E00055,2024-02-01,Operations,Salaries,45351.17,Yes
+E00056,2024-02-01,Operations,Software,2549.94,Yes
+E00057,2024-02-01,Operations,Travel,2317.16,Yes
+E00058,2024-02-01,Operations,Marketing Spend,7121.54,Yes
+E00059,2024-02-01,Operations,Office,1333.17,Yes
+E00060,2024-02-01,Operations,Legal,1847.89,Yes
+E00061,2024-02-01,Finance,Salaries,33547.94,Yes
+E00062,2024-02-01,Finance,Software,1955.13,Yes
+E00063,2024-02-01,Finance,Travel,1767.86,Yes
+E00064,2024-02-01,Finance,Marketing Spend,6101.43,Yes
+E00065,2024-02-01,Finance,Office,1100.14,Yes
+E00066,2024-02-01,Finance,Legal,1551.1,Yes
+E00067,2024-02-01,HR,Salaries,24081.13,Yes
+E00068,2024-02-01,HR,Software,1733.67,Yes
+E00069,2024-02-01,HR,Travel,1378.93,Yes
+E00070,2024-02-01,HR,Marketing Spend,4511.53,Yes
+E00071,2024-02-01,HR,Office,895.89,Yes
+E00072,2024-02-01,HR,Legal,1204.86,Yes
+E00073,2024-03-01,Sales,Salaries,64343.54,Yes
+E00074,2024-03-01,Sales,Software,4664.28,Yes
+E00075,2024-03-01,Sales,Travel,3619.59,Yes
+E00076,2024-03-01,Sales,Marketing Spend,11327.29,Yes
+E00077,2024-03-01,Sales,Office,1874.56,Yes
+E00078,2024-03-01,Sales,Legal,3056.12,Yes
+E00079,2024-03-01,Marketing,Salaries,47302.39,Yes
+E00080,2024-03-01,Marketing,Software,3344.68,Yes
+E00081,2024-03-01,Marketing,Travel,2531.23,Yes
+E00082,2024-03-01,Marketing,Marketing Spend,9244.14,Yes
+E00083,2024-03-01,Marketing,Office,1538.07,Yes
+E00084,2024-03-01,Marketing,Legal,2299.63,Yes
+E00085,2024-03-01,Engineering,Salaries,76900.01,Yes
+E00086,2024-03-01,Engineering,Software,4904.96,Yes
+E00087,2024-03-01,Engineering,Travel,3772.0,Yes
+E00088,2024-03-01,Engineering,Marketing Spend,13812.56,Yes
+E00089,2024-03-01,Engineering,Office,2654.96,Yes
+E00090,2024-03-01,Engineering,Legal,2839.88,Yes
+E00091,2024-03-01,Operations,Salaries,43465.51,Yes
+E00092,2024-03-01,Operations,Software,2882.46,Yes
+E00093,2024-03-01,Operations,Travel,2413.0,Yes
+E00094,2024-03-01,Operations,Marketing Spend,7245.61,Yes
+E00095,2024-03-01,Operations,Office,1235.63,Yes
+E00096,2024-03-01,Operations,Legal,1739.86,Yes
+E00097,2024-03-01,Finance,Salaries,32921.48,Yes
+E00098,2024-03-01,Finance,Software,2185.46,Yes
+E00099,2024-03-01,Finance,Travel,1579.05,Yes
+E00100,2024-03-01,Finance,Marketing Spend,4966.99,Yes
+E00101,2024-03-01,Finance,Office,953.14,Yes
+E00102,2024-03-01,Finance,Legal,1495.35,Yes
+E00103,2024-03-01,HR,Salaries,23923.85,Yes
+E00104,2024-03-01,HR,Software,1620.28,Yes
+E00105,2024-03-01,HR,Travel,1354.34,Yes
+E00106,2024-03-01,HR,Marketing Spend,4280.7,Yes
+E00107,2024-03-01,HR,Office,814.36,Yes
+E00108,2024-03-01,HR,Legal,1287.53,Yes
+E00109,2024-04-01,Sales,Salaries,70293.33,Yes
+E00110,2024-04-01,Sales,Software,4517.04,Yes
+E00111,2024-04-01,Sales,Travel,3265.52,Yes
+E00112,2024-04-01,Sales,Marketing Spend,10789.49,Yes
+E00113,2024-04-01,Sales,Office,1925.28,Yes
+E00114,2024-04-01,Sales,Legal,3061.37,Yes
+E00115,2024-04-01,Marketing,Salaries,47072.53,Yes
+E00116,2024-04-01,Marketing,Software,3082.61,Yes
+E00117,2024-04-01,Marketing,Travel,2536.4,Yes
+E00118,2024-04-01,Marketing,Marketing Spend,9228.77,Yes
+E00119,2024-04-01,Marketing,Office,1703.66,Yes
+E00120,2024-04-01,Marketing,Legal,2446.62,Yes
+E00121,2024-04-01,Engineering,Salaries,78142.67,Yes
+E00122,2024-04-01,Engineering,Software,4767.01,Yes
+E00123,2024-04-01,Engineering,Travel,4155.61,Yes
+E00124,2024-04-01,Engineering,Marketing Spend,11345.06,Yes
+E00125,2024-04-01,Engineering,Office,2581.34,Yes
+E00126,2024-04-01,Engineering,Legal,2908.57,Yes
+E00127,2024-04-01,Operations,Salaries,43600.26,Yes
+E00128,2024-04-01,Operations,Software,2737.34,Yes
+E00129,2024-04-01,Operations,Travel,2461.33,Yes
+E00130,2024-04-01,Operations,Marketing Spend,7643.68,Yes
+E00131,2024-04-01,Operations,Office,1299.88,Yes
+E00132,2024-04-01,Operations,Legal,1770.62,Yes
+E00133,2024-04-01,Finance,Salaries,33113.93,Yes
+E00134,2024-04-01,Finance,Software,1942.98,Yes
+E00135,2024-04-01,Finance,Travel,1541.57,Yes
+E00136,2024-04-01,Finance,Marketing Spend,6212.26,Yes
+E00137,2024-04-01,Finance,Office,946.81,Yes
+E00138,2024-04-01,Finance,Legal,1509.33,Yes
+E00139,2024-04-01,HR,Salaries,24916.27,Yes
+E00140,2024-04-01,HR,Software,1810.08,Yes
+E00141,2024-04-01,HR,Travel,1557.98,Yes
+E00142,2024-04-01,HR,Marketing Spend,4646.71,Yes
+E00143,2024-04-01,HR,Office,856.77,Yes
+E00144,2024-04-01,HR,Legal,1222.86,Yes
+E00145,2024-05-01,Sales,Salaries,65502.1,Yes
+E00146,2024-05-01,Sales,Software,3701.69,Yes
+E00147,2024-05-01,Sales,Travel,3266.09,Yes
+E00148,2024-05-01,Sales,Marketing Spend,11607.45,Yes
+E00149,2024-05-01,Sales,Office,2146.67,Yes
+E00150,2024-05-01,Sales,Legal,2918.03,Yes
+E00151,2024-05-01,Marketing,Salaries,46350.14,Yes
+E00152,2024-05-01,Marketing,Software,3642.74,Yes
+E00153,2024-05-01,Marketing,Travel,2817.4,Yes
+E00154,2024-05-01,Marketing,Marketing Spend,7956.66,Yes
+E00155,2024-05-01,Marketing,Office,1529.24,Yes
+E00156,2024-05-01,Marketing,Legal,2391.97,Yes
+E00157,2024-05-01,Engineering,Salaries,71585.95,Yes
+E00158,2024-05-01,Engineering,Software,4805.76,Yes
+E00159,2024-05-01,Engineering,Travel,3840.08,Yes
+E00160,2024-05-01,Engineering,Marketing Spend,12783.75,Yes
+E00161,2024-05-01,Engineering,Office,2261.1,Yes
+E00162,2024-05-01,Engineering,Legal,3575.9,Yes
+E00163,2024-05-01,Operations,Salaries,40953.01,Yes
+E00164,2024-05-01,Operations,Software,2814.56,Yes
+E00165,2024-05-01,Operations,Travel,2117.84,Yes
+E00166,2024-05-01,Operations,Marketing Spend,6705.13,Yes
+E00167,2024-05-01,Operations,Office,1471.63,Yes
+E00168,2024-05-01,Operations,Legal,1693.68,Yes
+E00169,2024-05-01,Finance,Salaries,32331.82,Yes
+E00170,2024-05-01,Finance,Software,2065.27,Yes
+E00171,2024-05-01,Finance,Travel,1745.84,Yes
+E00172,2024-05-01,Finance,Marketing Spend,5468.3,Yes
+E00173,2024-05-01,Finance,Office,1167.69,Yes
+E00174,2024-05-01,Finance,Legal,1234.9,Yes
+E00175,2024-05-01,HR,Salaries,24578.75,Yes
+E00176,2024-05-01,HR,Software,1683.65,Yes
+E00177,2024-05-01,HR,Travel,1519.41,Yes
+E00178,2024-05-01,HR,Marketing Spend,5010.04,Yes
+E00179,2024-05-01,HR,Office,902.21,Yes
+E00180,2024-05-01,HR,Legal,1129.33,Yes
+E00181,2024-06-01,Sales,Salaries,68900.97,Yes
+E00182,2024-06-01,Sales,Software,4585.56,Yes
+E00183,2024-06-01,Sales,Travel,3883.11,Yes
+E00184,2024-06-01,Sales,Marketing Spend,12346.07,Yes
+E00185,2024-06-01,Sales,Office,2283.93,Yes
+E00186,2024-06-01,Sales,Legal,2942.69,Yes
+E00187,2024-06-01,Marketing,Salaries,54832.94,Yes
+E00188,2024-06-01,Marketing,Software,3057.91,Yes
+E00189,2024-06-01,Marketing,Travel,2515.9,Yes
+E00190,2024-06-01,Marketing,Marketing Spend,9492.86,Yes
+E00191,2024-06-01,Marketing,Office,1827.43,Yes
+E00192,2024-06-01,Marketing,Legal,2219.07,Yes
+E00193,2024-06-01,Engineering,Salaries,72824.9,Yes
+E00194,2024-06-01,Engineering,Software,4941.08,Yes
+E00195,2024-06-01,Engineering,Travel,4182.52,Yes
+E00196,2024-06-01,Engineering,Marketing Spend,12648.68,Yes
+E00197,2024-06-01,Engineering,Office,2179.45,Yes
+E00198,2024-06-01,Engineering,Legal,2948.92,Yes
+E00199,2024-06-01,Operations,Salaries,39953.92,Yes
+E00200,2024-06-01,Operations,Software,2445.53,Yes
+E00201,2024-06-01,Operations,Travel,2012.94,Yes
+E00202,2024-06-01,Operations,Marketing Spend,7373.03,Yes
+E00203,2024-06-01,Operations,Office,1494.32,Yes
+E00204,2024-06-01,Operations,Legal,1759.46,Yes
+E00205,2024-06-01,Finance,Salaries,33720.59,Yes
+E00206,2024-06-01,Finance,Software,2126.3,Yes
+E00207,2024-06-01,Finance,Travel,1723.76,Yes
+E00208,2024-06-01,Finance,Marketing Spend,5699.66,Yes
+E00209,2024-06-01,Finance,Office,1175.44,Yes
+E00210,2024-06-01,Finance,Legal,1271.94,Yes
+E00211,2024-06-01,HR,Salaries,27423.39,Yes
+E00212,2024-06-01,HR,Software,1701.16,Yes
+E00213,2024-06-01,HR,Travel,1533.41,Yes
+E00214,2024-06-01,HR,Marketing Spend,5094.78,Yes
+E00215,2024-06-01,HR,Office,862.56,Yes
+E00216,2024-06-01,HR,Legal,1129.11,Yes
+E00217,2024-07-01,Sales,Salaries,60698.74,Yes
+E00218,2024-07-01,Sales,Software,3718.72,Yes
+E00219,2024-07-01,Sales,Travel,3627.44,Yes
+E00220,2024-07-01,Sales,Marketing Spend,10423.88,Yes
+E00221,2024-07-01,Sales,Office,1921.13,Yes
+E00222,2024-07-01,Sales,Legal,2629.44,Yes
+E00223,2024-07-01,Marketing,Salaries,50426.97,Yes
+E00224,2024-07-01,Marketing,Software,3605.15,Yes
+E00225,2024-07-01,Marketing,Travel,2999.46,Yes
+E00226,2024-07-01,Marketing,Marketing Spend,8476.84,Yes
+E00227,2024-07-01,Marketing,Office,1578.61,Yes
+E00228,2024-07-01,Marketing,Legal,2441.47,Yes
+E00229,2024-07-01,Engineering,Salaries,78696.37,Yes
+E00230,2024-07-01,Engineering,Software,4439.35,Yes
+E00231,2024-07-01,Engineering,Travel,3639.58,Yes
+E00232,2024-07-01,Engineering,Marketing Spend,12526.28,Yes
+E00233,2024-07-01,Engineering,Office,2568.49,Yes
+E00234,2024-07-01,Engineering,Legal,3127.66,Yes
+E00235,2024-07-01,Operations,Salaries,38428.36,Yes
+E00236,2024-07-01,Operations,Software,2377.1,Yes
+E00237,2024-07-01,Operations,Travel,2158.67,Yes
+E00238,2024-07-01,Operations,Marketing Spend,6441.08,Yes
+E00239,2024-07-01,Operations,Office,1289.91,Yes
+E00240,2024-07-01,Operations,Legal,1592.06,Yes
+E00241,2024-07-01,Finance,Salaries,29061.63,Yes
+E00242,2024-07-01,Finance,Software,2097.82,Yes
+E00243,2024-07-01,Finance,Travel,1695.13,Yes
+E00244,2024-07-01,Finance,Marketing Spend,6138.73,Yes
+E00245,2024-07-01,Finance,Office,1049.62,Yes
+E00246,2024-07-01,Finance,Legal,1293.43,Yes
+E00247,2024-07-01,HR,Salaries,24939.27,Yes
+E00248,2024-07-01,HR,Software,1750.99,Yes
+E00249,2024-07-01,HR,Travel,1613.89,Yes
+E00250,2024-07-01,HR,Marketing Spend,4433.74,Yes
+E00251,2024-07-01,HR,Office,993.7,Yes
+E00252,2024-07-01,HR,Legal,1198.43,Yes
+E00253,2024-08-01,Sales,Salaries,57682.33,Yes
+E00254,2024-08-01,Sales,Software,4220.95,Yes
+E00255,2024-08-01,Sales,Travel,3301.37,Yes
+E00256,2024-08-01,Sales,Marketing Spend,12438.89,Yes
+E00257,2024-08-01,Sales,Office,1990.47,Yes
+E00258,2024-08-01,Sales,Legal,3047.87,Yes
+E00259,2024-08-01,Marketing,Salaries,49880.98,Yes
+E00260,2024-08-01,Marketing,Software,3555.37,Yes
+E00261,2024-08-01,Marketing,Travel,3056.04,Yes
+E00262,2024-08-01,Marketing,Marketing Spend,8662.43,Yes
+E00263,2024-08-01,Marketing,Office,1824.42,Yes
+E00264,2024-08-01,Marketing,Legal,2041.64,Yes
+E00265,2024-08-01,Engineering,Salaries,65882.61,Yes
+E00266,2024-08-01,Engineering,Software,5091.73,Yes
+E00267,2024-08-01,Engineering,Travel,4065.11,Yes
+E00268,2024-08-01,Engineering,Marketing Spend,11611.2,Yes
+E00269,2024-08-01,Engineering,Office,2406.23,Yes
+E00270,2024-08-01,Engineering,Legal,2995.77,Yes
+E00271,2024-08-01,Operations,Salaries,38536.56,Yes
+E00272,2024-08-01,Operations,Software,2993.77,Yes
+E00273,2024-08-01,Operations,Travel,2504.75,Yes
+E00274,2024-08-01,Operations,Marketing Spend,7579.25,Yes
+E00275,2024-08-01,Operations,Office,1243.6,Yes
+E00276,2024-08-01,Operations,Legal,1684.69,Yes
+E00277,2024-08-01,Finance,Salaries,33396.76,Yes
+E00278,2024-08-01,Finance,Software,2114.02,Yes
+E00279,2024-08-01,Finance,Travel,1736.28,Yes
+E00280,2024-08-01,Finance,Marketing Spend,5356.41,Yes
+E00281,2024-08-01,Finance,Office,1160.46,Yes
+E00282,2024-08-01,Finance,Legal,1315.57,Yes
+E00283,2024-08-01,HR,Salaries,26366.99,Yes
+E00284,2024-08-01,HR,Software,1629.45,Yes
+E00285,2024-08-01,HR,Travel,1648.31,Yes
+E00286,2024-08-01,HR,Marketing Spend,4998.61,Yes
+E00287,2024-08-01,HR,Office,826.69,Yes
+E00288,2024-08-01,HR,Legal,1282.73,Yes
+E00289,2024-09-01,Sales,Salaries,69785.69,Yes
+E00290,2024-09-01,Sales,Software,4158.74,Yes
+E00291,2024-09-01,Sales,Travel,3657.96,Yes
+E00292,2024-09-01,Sales,Marketing Spend,11324.78,Yes
+E00293,2024-09-01,Sales,Office,2249.28,Yes
+E00294,2024-09-01,Sales,Legal,3079.7,Yes
+E00295,2024-09-01,Marketing,Salaries,43984.26,Yes
+E00296,2024-09-01,Marketing,Software,3068.27,Yes
+E00297,2024-09-01,Marketing,Travel,2480.82,Yes
+E00298,2024-09-01,Marketing,Marketing Spend,8042.91,Yes
+E00299,2024-09-01,Marketing,Office,1498.06,Yes
+E00300,2024-09-01,Marketing,Legal,2249.88,Yes
+E00301,2024-09-01,Engineering,Salaries,65582.32,Yes
+E00302,2024-09-01,Engineering,Software,5313.85,Yes
+E00303,2024-09-01,Engineering,Travel,3810.63,Yes
+E00304,2024-09-01,Engineering,Marketing Spend,13168.28,Yes
+E00305,2024-09-01,Engineering,Office,2141.9,Yes
+E00306,2024-09-01,Engineering,Legal,3244.41,Yes
+E00307,2024-09-01,Operations,Salaries,38829.22,Yes
+E00308,2024-09-01,Operations,Software,3002.1,Yes
+E00309,2024-09-01,Operations,Travel,2332.39,Yes
+E00310,2024-09-01,Operations,Marketing Spend,7463.33,Yes
+E00311,2024-09-01,Operations,Office,1236.27,Yes
+E00312,2024-09-01,Operations,Legal,1661.57,Yes
+E00313,2024-09-01,Finance,Salaries,33701.64,Yes
+E00314,2024-09-01,Finance,Software,2133.78,Yes
+E00315,2024-09-01,Finance,Travel,1859.26,Yes
+E00316,2024-09-01,Finance,Marketing Spend,5045.52,Yes
+E00317,2024-09-01,Finance,Office,1091.88,Yes
+E00318,2024-09-01,Finance,Legal,1443.91,Yes
+E00319,2024-09-01,HR,Salaries,28866.39,Yes
+E00320,2024-09-01,HR,Software,1878.16,Yes
+E00321,2024-09-01,HR,Travel,1405.27,Yes
+E00322,2024-09-01,HR,Marketing Spend,4563.21,Yes
+E00323,2024-09-01,HR,Office,905.17,Yes
+E00324,2024-09-01,HR,Legal,1323.36,Yes
+E00325,2024-10-01,Sales,Salaries,63796.92,Yes
+E00326,2024-10-01,Sales,Software,3939.64,Yes
+E00327,2024-10-01,Sales,Travel,3871.96,Yes
+E00328,2024-10-01,Sales,Marketing Spend,9978.91,Yes
+E00329,2024-10-01,Sales,Office,2196.7,Yes
+E00330,2024-10-01,Sales,Legal,2976.24,Yes
+E00331,2024-10-01,Marketing,Salaries,43904.93,Yes
+E00332,2024-10-01,Marketing,Software,3100.94,Yes
+E00333,2024-10-01,Marketing,Travel,2968.21,Yes
+E00334,2024-10-01,Marketing,Marketing Spend,9505.85,Yes
+E00335,2024-10-01,Marketing,Office,1779.79,Yes
+E00336,2024-10-01,Marketing,Legal,2175.01,Yes
+E00337,2024-10-01,Engineering,Salaries,66846.42,Yes
+E00338,2024-10-01,Engineering,Software,5226.06,Yes
+E00339,2024-10-01,Engineering,Travel,3948.61,Yes
+E00340,2024-10-01,Engineering,Marketing Spend,14281.01,Yes
+E00341,2024-10-01,Engineering,Office,2148.39,Yes
+E00342,2024-10-01,Engineering,Legal,2896.89,Yes
+E00343,2024-10-01,Operations,Salaries,39965.38,Yes
+E00344,2024-10-01,Operations,Software,2918.16,Yes
+E00345,2024-10-01,Operations,Travel,2271.48,Yes
+E00346,2024-10-01,Operations,Marketing Spend,6807.77,Yes
+E00347,2024-10-01,Operations,Office,1345.99,Yes
+E00348,2024-10-01,Operations,Legal,1716.31,Yes
+E00349,2024-10-01,Finance,Salaries,34883.62,Yes
+E00350,2024-10-01,Finance,Software,2044.86,Yes
+E00351,2024-10-01,Finance,Travel,1647.01,Yes
+E00352,2024-10-01,Finance,Marketing Spend,5751.32,Yes
+E00353,2024-10-01,Finance,Office,1035.57,Yes
+E00354,2024-10-01,Finance,Legal,1520.58,Yes
+E00355,2024-10-01,HR,Salaries,24152.5,Yes
+E00356,2024-10-01,HR,Software,1972.89,Yes
+E00357,2024-10-01,HR,Travel,1422.36,Yes
+E00358,2024-10-01,HR,Marketing Spend,4692.38,Yes
+E00359,2024-10-01,HR,Office,973.38,Yes
+E00360,2024-10-01,HR,Legal,1081.8,Yes
+E00361,2024-11-01,Sales,Salaries,62527.46,Yes
+E00362,2024-11-01,Sales,Software,4281.97,Yes
+E00363,2024-11-01,Sales,Travel,3537.59,Yes
+E00364,2024-11-01,Sales,Marketing Spend,10217.32,Yes
+E00365,2024-11-01,Sales,Office,2207.4,Yes
+E00366,2024-11-01,Sales,Legal,2829.3,Yes
+E00367,2024-11-01,Marketing,Salaries,51787.04,Yes
+E00368,2024-11-01,Marketing,Software,2960.75,Yes
+E00369,2024-11-01,Marketing,Travel,3062.34,Yes
+E00370,2024-11-01,Marketing,Marketing Spend,9214.62,Yes
+E00371,2024-11-01,Marketing,Office,1662.54,Yes
+E00372,2024-11-01,Marketing,Legal,2233.78,Yes
+E00373,2024-11-01,Engineering,Salaries,69045.01,Yes
+E00374,2024-11-01,Engineering,Software,4636.26,Yes
+E00375,2024-11-01,Engineering,Travel,3977.47,Yes
+E00376,2024-11-01,Engineering,Marketing Spend,13574.15,Yes
+E00377,2024-11-01,Engineering,Office,2190.37,Yes
+E00378,2024-11-01,Engineering,Legal,2823.62,Yes
+E00379,2024-11-01,Operations,Salaries,43628.49,Yes
+E00380,2024-11-01,Operations,Software,2907.11,Yes
+E00381,2024-11-01,Operations,Travel,2020.58,Yes
+E00382,2024-11-01,Operations,Marketing Spend,7385.62,Yes
+E00383,2024-11-01,Operations,Office,1310.34,Yes
+E00384,2024-11-01,Operations,Legal,1745.66,Yes
+E00385,2024-11-01,Finance,Salaries,33063.25,Yes
+E00386,2024-11-01,Finance,Software,2116.25,Yes
+E00387,2024-11-01,Finance,Travel,1660.46,Yes
+E00388,2024-11-01,Finance,Marketing Spend,6268.42,Yes
+E00389,2024-11-01,Finance,Office,1092.0,Yes
+E00390,2024-11-01,Finance,Legal,1299.69,Yes
+E00391,2024-11-01,HR,Salaries,28085.48,Yes
+E00392,2024-11-01,HR,Software,1602.13,Yes
+E00393,2024-11-01,HR,Travel,1463.65,Yes
+E00394,2024-11-01,HR,Marketing Spend,4437.91,Yes
+E00395,2024-11-01,HR,Office,807.51,Yes
+E00396,2024-11-01,HR,Legal,1238.13,Yes
+E00397,2024-12-01,Sales,Salaries,68061.44,Yes
+E00398,2024-12-01,Sales,Software,3878.85,Yes
+E00399,2024-12-01,Sales,Travel,3712.41,Yes
+E00400,2024-12-01,Sales,Marketing Spend,10958.72,Yes
+E00401,2024-12-01,Sales,Office,2164.95,Yes
+E00402,2024-12-01,Sales,Legal,2517.23,Yes
+E00403,2024-12-01,Marketing,Salaries,48285.32,Yes
+E00404,2024-12-01,Marketing,Software,3459.71,Yes
+E00405,2024-12-01,Marketing,Travel,2488.23,Yes
+E00406,2024-12-01,Marketing,Marketing Spend,8235.37,Yes
+E00407,2024-12-01,Marketing,Office,1738.7,Yes
+E00408,2024-12-01,Marketing,Legal,2365.01,Yes
+E00409,2024-12-01,Engineering,Salaries,75407.57,Yes
+E00410,2024-12-01,Engineering,Software,5031.04,Yes
+E00411,2024-12-01,Engineering,Travel,3889.91,Yes
+E00412,2024-12-01,Engineering,Marketing Spend,13795.8,Yes
+E00413,2024-12-01,Engineering,Office,2318.95,Yes
+E00414,2024-12-01,Engineering,Legal,3088.38,Yes
+E00415,2024-12-01,Operations,Salaries,37580.97,Yes
+E00416,2024-12-01,Operations,Software,2707.54,Yes
+E00417,2024-12-01,Operations,Travel,2170.27,Yes
+E00418,2024-12-01,Operations,Marketing Spend,6962.52,Yes
+E00419,2024-12-01,Operations,Office,1420.73,Yes
+E00420,2024-12-01,Operations,Legal,1962.03,Yes
+E00421,2024-12-01,Finance,Salaries,29967.9,Yes
+E00422,2024-12-01,Finance,Software,1935.25,Yes
+E00423,2024-12-01,Finance,Travel,1952.9,Yes
+E00424,2024-12-01,Finance,Marketing Spend,5143.56,Yes
+E00425,2024-12-01,Finance,Office,1081.23,Yes
+E00426,2024-12-01,Finance,Legal,1278.11,Yes
+E00427,2024-12-01,HR,Salaries,26580.64,Yes
+E00428,2024-12-01,HR,Software,2013.2,Yes
+E00429,2024-12-01,HR,Travel,1558.41,Yes
+E00430,2024-12-01,HR,Marketing Spend,5090.91,Yes
+E00431,2024-12-01,HR,Office,948.94,Yes
+E00432,2024-12-01,HR,Legal,1262.87,Yes

@@ -1,0 +1,517 @@
+sale_id,date,department,region,product,amount,rep
+S00001,2024-01-01,Sales,North America,Training,552.02,Rep_04
+S00002,2024-01-01,Sales,North America,Enterprise Licence,4034.86,Rep_05
+S00003,2024-01-01,Sales,APAC,Training,621.47,Rep_09
+S00004,2024-01-01,Sales,EMEA,Pro Licence,942.75,Rep_04
+S00005,2024-01-01,Sales,APAC,Training,661.67,Rep_04
+S00006,2024-01-01,Sales,APAC,Support Pack,341.34,Rep_04
+S00007,2024-01-01,Sales,North America,Enterprise Licence,4551.84,Rep_10
+S00008,2024-01-01,Sales,APAC,Support Pack,263.71,Rep_09
+S00009,2024-01-01,Sales,EMEA,Pro Licence,811.33,Rep_01
+S00010,2024-01-01,Sales,EMEA,Support Pack,313.58,Rep_04
+S00011,2024-01-01,Sales,APAC,Support Pack,358.9,Rep_02
+S00012,2024-01-01,Sales,North America,Training,618.92,Rep_10
+S00013,2024-01-01,Sales,EMEA,Training,715.11,Rep_03
+S00014,2024-01-01,Sales,APAC,Enterprise Licence,5325.07,Rep_03
+S00015,2024-01-01,Sales,North America,Training,635.04,Rep_09
+S00016,2024-01-01,Sales,North America,Enterprise Licence,3883.37,Rep_03
+S00017,2024-01-01,Sales,EMEA,Training,653.61,Rep_02
+S00018,2024-01-01,Sales,North America,Training,642.72,Rep_05
+S00019,2024-01-01,Sales,EMEA,Consulting,1874.36,Rep_03
+S00020,2024-01-01,Sales,North America,Consulting,2182.1,Rep_11
+S00021,2024-01-01,Sales,APAC,Enterprise Licence,4522.68,Rep_07
+S00022,2024-01-01,Sales,APAC,Enterprise Licence,4382.25,Rep_08
+S00023,2024-01-01,Sales,APAC,Pro Licence,716.66,Rep_10
+S00024,2024-01-01,Sales,EMEA,Enterprise Licence,4782.65,Rep_02
+S00025,2024-01-01,Sales,EMEA,Pro Licence,713.24,Rep_03
+S00026,2024-01-01,Sales,North America,Enterprise Licence,4470.55,Rep_09
+S00027,2024-01-01,Sales,North America,Support Pack,335.91,Rep_05
+S00028,2024-01-01,Marketing,North America,Support Pack,274.52,Rep_09
+S00029,2024-01-01,Marketing,North America,Support Pack,256.17,Rep_06
+S00030,2024-01-01,Marketing,EMEA,Enterprise Licence,4418.73,Rep_07
+S00031,2024-01-01,Marketing,EMEA,Training,596.95,Rep_09
+S00032,2024-01-01,Marketing,North America,Pro Licence,730.74,Rep_06
+S00033,2024-01-01,Marketing,North America,Training,671.87,Rep_05
+S00034,2024-01-01,Marketing,EMEA,Enterprise Licence,4854.05,Rep_02
+S00035,2024-01-01,Marketing,APAC,Support Pack,277.95,Rep_11
+S00036,2024-01-01,Marketing,EMEA,Enterprise Licence,4429.1,Rep_02
+S00037,2024-01-01,Marketing,EMEA,Training,598.43,Rep_02
+S00038,2024-01-01,Marketing,APAC,Consulting,2095.63,Rep_06
+S00039,2024-01-01,Marketing,EMEA,Training,621.98,Rep_07
+S00040,2024-01-01,Marketing,APAC,Support Pack,297.98,Rep_10
+S00041,2024-01-01,Marketing,APAC,Enterprise Licence,4269.61,Rep_11
+S00042,2024-01-01,Marketing,APAC,Consulting,2534.28,Rep_11
+S00043,2024-01-01,Marketing,EMEA,Training,550.84,Rep_04
+S00044,2024-01-01,Marketing,EMEA,Support Pack,255.45,Rep_12
+S00045,2024-01-01,Marketing,North America,Support Pack,356.29,Rep_11
+S00046,2024-02-01,Sales,APAC,Support Pack,324.0,Rep_12
+S00047,2024-02-01,Sales,EMEA,Enterprise Licence,4467.99,Rep_11
+S00048,2024-02-01,Sales,APAC,Training,510.76,Rep_09
+S00049,2024-02-01,Sales,EMEA,Enterprise Licence,3827.04,Rep_11
+S00050,2024-02-01,Sales,EMEA,Enterprise Licence,4630.01,Rep_04
+S00051,2024-02-01,Sales,APAC,Support Pack,333.6,Rep_07
+S00052,2024-02-01,Sales,APAC,Training,627.68,Rep_10
+S00053,2024-02-01,Sales,North America,Consulting,2462.08,Rep_12
+S00054,2024-02-01,Sales,EMEA,Pro Licence,959.87,Rep_02
+S00055,2024-02-01,Sales,North America,Consulting,1894.61,Rep_07
+S00056,2024-02-01,Sales,APAC,Support Pack,293.77,Rep_11
+S00057,2024-02-01,Sales,North America,Consulting,2312.68,Rep_02
+S00058,2024-02-01,Sales,North America,Training,593.67,Rep_05
+S00059,2024-02-01,Sales,North America,Training,579.1,Rep_08
+S00060,2024-02-01,Sales,APAC,Training,597.81,Rep_03
+S00061,2024-02-01,Sales,EMEA,Support Pack,281.27,Rep_08
+S00062,2024-02-01,Sales,APAC,Consulting,2520.15,Rep_07
+S00063,2024-02-01,Sales,EMEA,Enterprise Licence,5127.0,Rep_10
+S00064,2024-02-01,Sales,North America,Training,649.65,Rep_09
+S00065,2024-02-01,Sales,APAC,Enterprise Licence,5395.57,Rep_01
+S00066,2024-02-01,Marketing,North America,Support Pack,338.61,Rep_06
+S00067,2024-02-01,Marketing,APAC,Pro Licence,839.49,Rep_05
+S00068,2024-02-01,Marketing,EMEA,Pro Licence,843.22,Rep_05
+S00069,2024-02-01,Marketing,North America,Enterprise Licence,4039.44,Rep_07
+S00070,2024-02-01,Marketing,APAC,Pro Licence,693.37,Rep_04
+S00071,2024-02-01,Marketing,North America,Consulting,2451.75,Rep_08
+S00072,2024-02-01,Marketing,EMEA,Pro Licence,874.75,Rep_04
+S00073,2024-02-01,Marketing,North America,Enterprise Licence,4009.54,Rep_05
+S00074,2024-02-01,Marketing,North America,Support Pack,323.97,Rep_09
+S00075,2024-02-01,Marketing,North America,Enterprise Licence,5046.55,Rep_12
+S00076,2024-02-01,Marketing,APAC,Support Pack,323.52,Rep_02
+S00077,2024-02-01,Marketing,North America,Pro Licence,882.93,Rep_03
+S00078,2024-02-01,Marketing,APAC,Consulting,1936.61,Rep_11
+S00079,2024-02-01,Marketing,APAC,Training,544.98,Rep_04
+S00080,2024-02-01,Marketing,APAC,Consulting,2338.36,Rep_03
+S00081,2024-02-01,Marketing,EMEA,Support Pack,336.18,Rep_11
+S00082,2024-02-01,Marketing,North America,Training,549.48,Rep_12
+S00083,2024-02-01,Marketing,APAC,Pro Licence,721.04,Rep_09
+S00084,2024-03-01,Sales,APAC,Enterprise Licence,4418.52,Rep_02
+S00085,2024-03-01,Sales,APAC,Enterprise Licence,4717.63,Rep_10
+S00086,2024-03-01,Sales,North America,Pro Licence,925.4,Rep_03
+S00087,2024-03-01,Sales,EMEA,Training,588.35,Rep_10
+S00088,2024-03-01,Sales,North America,Pro Licence,843.62,Rep_05
+S00089,2024-03-01,Sales,North America,Enterprise Licence,4034.08,Rep_05
+S00090,2024-03-01,Sales,North America,Consulting,2097.71,Rep_08
+S00091,2024-03-01,Sales,North America,Training,678.34,Rep_06
+S00092,2024-03-01,Sales,EMEA,Enterprise Licence,4780.21,Rep_06
+S00093,2024-03-01,Sales,North America,Support Pack,339.58,Rep_07
+S00094,2024-03-01,Sales,APAC,Support Pack,319.08,Rep_03
+S00095,2024-03-01,Sales,EMEA,Pro Licence,893.84,Rep_12
+S00096,2024-03-01,Sales,APAC,Training,598.01,Rep_04
+S00097,2024-03-01,Sales,North America,Enterprise Licence,4650.49,Rep_04
+S00098,2024-03-01,Sales,North America,Enterprise Licence,4845.29,Rep_10
+S00099,2024-03-01,Marketing,North America,Training,510.91,Rep_04
+S00100,2024-03-01,Marketing,North America,Enterprise Licence,5243.4,Rep_11
+S00101,2024-03-01,Marketing,EMEA,Support Pack,261.43,Rep_03
+S00102,2024-03-01,Marketing,North America,Consulting,2458.43,Rep_01
+S00103,2024-03-01,Marketing,EMEA,Pro Licence,820.83,Rep_02
+S00104,2024-03-01,Marketing,EMEA,Enterprise Licence,4751.46,Rep_07
+S00105,2024-03-01,Marketing,APAC,Enterprise Licence,4578.12,Rep_02
+S00106,2024-03-01,Marketing,North America,Support Pack,307.71,Rep_12
+S00107,2024-03-01,Marketing,APAC,Consulting,2243.17,Rep_02
+S00108,2024-03-01,Marketing,North America,Training,638.39,Rep_03
+S00109,2024-03-01,Marketing,North America,Training,665.01,Rep_03
+S00110,2024-03-01,Marketing,APAC,Support Pack,272.62,Rep_11
+S00111,2024-03-01,Marketing,APAC,Consulting,2576.15,Rep_02
+S00112,2024-03-01,Marketing,North America,Enterprise Licence,4203.8,Rep_11
+S00113,2024-03-01,Marketing,APAC,Training,593.04,Rep_02
+S00114,2024-03-01,Marketing,APAC,Enterprise Licence,4219.53,Rep_06
+S00115,2024-03-01,Marketing,APAC,Training,549.71,Rep_01
+S00116,2024-03-01,Marketing,EMEA,Pro Licence,802.29,Rep_04
+S00117,2024-04-01,Sales,APAC,Support Pack,274.44,Rep_05
+S00118,2024-04-01,Sales,EMEA,Pro Licence,841.63,Rep_04
+S00119,2024-04-01,Sales,EMEA,Support Pack,266.98,Rep_07
+S00120,2024-04-01,Sales,APAC,Enterprise Licence,4922.14,Rep_05
+S00121,2024-04-01,Sales,North America,Enterprise Licence,4537.52,Rep_06
+S00122,2024-04-01,Sales,North America,Enterprise Licence,4047.29,Rep_07
+S00123,2024-04-01,Sales,EMEA,Pro Licence,780.47,Rep_07
+S00124,2024-04-01,Sales,North America,Enterprise Licence,4672.85,Rep_01
+S00125,2024-04-01,Sales,North America,Pro Licence,729.26,Rep_06
+S00126,2024-04-01,Sales,North America,Consulting,2067.06,Rep_11
+S00127,2024-04-01,Sales,APAC,Pro Licence,801.54,Rep_07
+S00128,2024-04-01,Sales,APAC,Pro Licence,873.73,Rep_06
+S00129,2024-04-01,Sales,EMEA,Training,598.99,Rep_09
+S00130,2024-04-01,Sales,EMEA,Support Pack,289.34,Rep_02
+S00131,2024-04-01,Sales,North America,Support Pack,310.77,Rep_01
+S00132,2024-04-01,Sales,APAC,Enterprise Licence,4245.62,Rep_02
+S00133,2024-04-01,Marketing,North America,Support Pack,320.24,Rep_04
+S00134,2024-04-01,Marketing,APAC,Training,649.68,Rep_01
+S00135,2024-04-01,Marketing,North America,Consulting,2442.65,Rep_07
+S00136,2024-04-01,Marketing,EMEA,Pro Licence,886.56,Rep_08
+S00137,2024-04-01,Marketing,EMEA,Training,599.42,Rep_09
+S00138,2024-04-01,Marketing,APAC,Enterprise Licence,4777.83,Rep_02
+S00139,2024-04-01,Marketing,North America,Support Pack,296.83,Rep_02
+S00140,2024-04-01,Marketing,EMEA,Consulting,2582.47,Rep_12
+S00141,2024-04-01,Marketing,APAC,Training,581.08,Rep_02
+S00142,2024-04-01,Marketing,North America,Pro Licence,693.32,Rep_11
+S00143,2024-04-01,Marketing,North America,Enterprise Licence,5183.36,Rep_07
+S00144,2024-04-01,Marketing,North America,Consulting,2315.63,Rep_02
+S00145,2024-04-01,Marketing,APAC,Support Pack,277.9,Rep_11
+S00146,2024-04-01,Marketing,EMEA,Pro Licence,683.56,Rep_05
+S00147,2024-04-01,Marketing,APAC,Enterprise Licence,5144.7,Rep_05
+S00148,2024-04-01,Marketing,North America,Enterprise Licence,4936.42,Rep_05
+S00149,2024-04-01,Marketing,EMEA,Enterprise Licence,5009.02,Rep_11
+S00150,2024-04-01,Marketing,APAC,Pro Licence,701.75,Rep_05
+S00151,2024-04-01,Marketing,APAC,Support Pack,344.13,Rep_03
+S00152,2024-04-01,Marketing,North America,Support Pack,331.4,Rep_12
+S00153,2024-04-01,Marketing,EMEA,Consulting,2507.87,Rep_08
+S00154,2024-04-01,Marketing,EMEA,Training,536.97,Rep_10
+S00155,2024-04-01,Marketing,APAC,Training,555.68,Rep_05
+S00156,2024-05-01,Sales,APAC,Support Pack,307.51,Rep_03
+S00157,2024-05-01,Sales,North America,Training,569.48,Rep_06
+S00158,2024-05-01,Sales,APAC,Consulting,1969.14,Rep_04
+S00159,2024-05-01,Sales,APAC,Consulting,2143.4,Rep_02
+S00160,2024-05-01,Sales,North America,Enterprise Licence,4700.36,Rep_10
+S00161,2024-05-01,Sales,APAC,Pro Licence,774.57,Rep_07
+S00162,2024-05-01,Sales,North America,Consulting,2480.94,Rep_07
+S00163,2024-05-01,Sales,North America,Pro Licence,799.21,Rep_02
+S00164,2024-05-01,Sales,North America,Pro Licence,734.63,Rep_04
+S00165,2024-05-01,Sales,North America,Support Pack,275.13,Rep_12
+S00166,2024-05-01,Sales,North America,Support Pack,329.35,Rep_09
+S00167,2024-05-01,Sales,North America,Enterprise Licence,3965.17,Rep_06
+S00168,2024-05-01,Sales,North America,Pro Licence,950.4,Rep_05
+S00169,2024-05-01,Sales,North America,Training,580.3,Rep_08
+S00170,2024-05-01,Sales,APAC,Support Pack,305.35,Rep_06
+S00171,2024-05-01,Sales,North America,Enterprise Licence,4373.27,Rep_12
+S00172,2024-05-01,Sales,APAC,Support Pack,328.05,Rep_11
+S00173,2024-05-01,Sales,APAC,Enterprise Licence,5165.04,Rep_09
+S00174,2024-05-01,Sales,EMEA,Consulting,2196.98,Rep_03
+S00175,2024-05-01,Sales,North America,Consulting,2137.61,Rep_12
+S00176,2024-05-01,Sales,APAC,Consulting,2520.61,Rep_05
+S00177,2024-05-01,Sales,APAC,Pro Licence,684.6,Rep_06
+S00178,2024-05-01,Sales,North America,Enterprise Licence,4027.09,Rep_02
+S00179,2024-05-01,Sales,APAC,Consulting,2116.06,Rep_09
+S00180,2024-05-01,Sales,North America,Support Pack,342.57,Rep_09
+S00181,2024-05-01,Sales,APAC,Support Pack,327.77,Rep_02
+S00182,2024-05-01,Sales,APAC,Consulting,2097.6,Rep_06
+S00183,2024-05-01,Sales,North America,Training,551.72,Rep_01
+S00184,2024-05-01,Sales,EMEA,Enterprise Licence,4815.25,Rep_07
+S00185,2024-05-01,Marketing,EMEA,Consulting,2289.49,Rep_10
+S00186,2024-05-01,Marketing,North America,Training,564.38,Rep_06
+S00187,2024-05-01,Marketing,APAC,Enterprise Licence,3924.41,Rep_02
+S00188,2024-05-01,Marketing,EMEA,Pro Licence,782.96,Rep_10
+S00189,2024-05-01,Marketing,APAC,Enterprise Licence,4759.93,Rep_11
+S00190,2024-05-01,Marketing,EMEA,Support Pack,359.37,Rep_07
+S00191,2024-05-01,Marketing,North America,Enterprise Licence,4037.45,Rep_05
+S00192,2024-05-01,Marketing,APAC,Pro Licence,833.47,Rep_05
+S00193,2024-05-01,Marketing,APAC,Enterprise Licence,4213.94,Rep_09
+S00194,2024-05-01,Marketing,EMEA,Enterprise Licence,4242.56,Rep_12
+S00195,2024-05-01,Marketing,EMEA,Training,529.42,Rep_01
+S00196,2024-05-01,Marketing,APAC,Training,557.98,Rep_02
+S00197,2024-05-01,Marketing,North America,Training,694.74,Rep_09
+S00198,2024-05-01,Marketing,North America,Pro Licence,715.52,Rep_06
+S00199,2024-05-01,Marketing,APAC,Consulting,2606.86,Rep_06
+S00200,2024-05-01,Marketing,North America,Consulting,2622.41,Rep_01
+S00201,2024-05-01,Marketing,North America,Enterprise Licence,4965.79,Rep_08
+S00202,2024-05-01,Marketing,EMEA,Enterprise Licence,4838.08,Rep_08
+S00203,2024-05-01,Marketing,North America,Pro Licence,740.66,Rep_10
+S00204,2024-05-01,Marketing,APAC,Enterprise Licence,4070.17,Rep_07
+S00205,2024-05-01,Marketing,APAC,Enterprise Licence,5223.84,Rep_08
+S00206,2024-05-01,Marketing,North America,Support Pack,342.6,Rep_12
+S00207,2024-05-01,Marketing,APAC,Pro Licence,764.44,Rep_01
+S00208,2024-05-01,Marketing,EMEA,Enterprise Licence,4722.09,Rep_08
+S00209,2024-05-01,Marketing,EMEA,Enterprise Licence,4272.67,Rep_12
+S00210,2024-05-01,Marketing,North America,Enterprise Licence,4913.93,Rep_06
+S00211,2024-05-01,Marketing,APAC,Consulting,2504.06,Rep_04
+S00212,2024-05-01,Marketing,EMEA,Training,710.79,Rep_03
+S00213,2024-06-01,Sales,EMEA,Training,686.58,Rep_12
+S00214,2024-06-01,Sales,EMEA,Training,661.28,Rep_10
+S00215,2024-06-01,Sales,APAC,Support Pack,305.34,Rep_03
+S00216,2024-06-01,Sales,North America,Pro Licence,876.66,Rep_03
+S00217,2024-06-01,Sales,North America,Pro Licence,724.64,Rep_05
+S00218,2024-06-01,Sales,EMEA,Support Pack,288.8,Rep_07
+S00219,2024-06-01,Sales,EMEA,Enterprise Licence,5217.65,Rep_03
+S00220,2024-06-01,Sales,EMEA,Pro Licence,723.61,Rep_08
+S00221,2024-06-01,Sales,EMEA,Support Pack,332.26,Rep_11
+S00222,2024-06-01,Sales,North America,Support Pack,331.81,Rep_06
+S00223,2024-06-01,Sales,APAC,Consulting,1978.63,Rep_01
+S00224,2024-06-01,Sales,APAC,Consulting,2177.19,Rep_10
+S00225,2024-06-01,Sales,EMEA,Enterprise Licence,5078.02,Rep_04
+S00226,2024-06-01,Sales,APAC,Consulting,1960.64,Rep_07
+S00227,2024-06-01,Sales,APAC,Support Pack,336.18,Rep_06
+S00228,2024-06-01,Sales,APAC,Support Pack,357.62,Rep_02
+S00229,2024-06-01,Sales,APAC,Pro Licence,742.68,Rep_04
+S00230,2024-06-01,Sales,North America,Training,542.91,Rep_12
+S00231,2024-06-01,Sales,North America,Training,711.46,Rep_06
+S00232,2024-06-01,Sales,APAC,Pro Licence,731.67,Rep_01
+S00233,2024-06-01,Sales,EMEA,Pro Licence,856.55,Rep_04
+S00234,2024-06-01,Sales,APAC,Support Pack,300.96,Rep_01
+S00235,2024-06-01,Sales,APAC,Enterprise Licence,4852.55,Rep_07
+S00236,2024-06-01,Marketing,North America,Support Pack,284.09,Rep_10
+S00237,2024-06-01,Marketing,EMEA,Enterprise Licence,4582.91,Rep_12
+S00238,2024-06-01,Marketing,EMEA,Enterprise Licence,5329.23,Rep_08
+S00239,2024-06-01,Marketing,APAC,Enterprise Licence,4541.05,Rep_08
+S00240,2024-06-01,Marketing,APAC,Consulting,2328.76,Rep_08
+S00241,2024-06-01,Marketing,North America,Consulting,2227.27,Rep_08
+S00242,2024-06-01,Marketing,APAC,Pro Licence,950.19,Rep_08
+S00243,2024-06-01,Marketing,EMEA,Enterprise Licence,4016.05,Rep_01
+S00244,2024-06-01,Marketing,EMEA,Training,601.55,Rep_01
+S00245,2024-06-01,Marketing,North America,Enterprise Licence,4024.07,Rep_09
+S00246,2024-06-01,Marketing,North America,Training,709.83,Rep_02
+S00247,2024-06-01,Marketing,North America,Enterprise Licence,4752.27,Rep_03
+S00248,2024-06-01,Marketing,EMEA,Enterprise Licence,5039.95,Rep_01
+S00249,2024-06-01,Marketing,North America,Support Pack,329.05,Rep_01
+S00250,2024-06-01,Marketing,North America,Enterprise Licence,3886.39,Rep_10
+S00251,2024-06-01,Marketing,North America,Enterprise Licence,4161.05,Rep_03
+S00252,2024-06-01,Marketing,EMEA,Training,565.51,Rep_06
+S00253,2024-06-01,Marketing,EMEA,Support Pack,351.02,Rep_04
+S00254,2024-06-01,Marketing,EMEA,Support Pack,256.83,Rep_02
+S00255,2024-06-01,Marketing,North America,Enterprise Licence,4741.21,Rep_04
+S00256,2024-06-01,Marketing,EMEA,Training,701.96,Rep_06
+S00257,2024-06-01,Marketing,APAC,Support Pack,274.55,Rep_08
+S00258,2024-06-01,Marketing,APAC,Support Pack,323.66,Rep_08
+S00259,2024-06-01,Marketing,North America,Training,513.06,Rep_05
+S00260,2024-06-01,Marketing,EMEA,Consulting,2335.74,Rep_02
+S00261,2024-06-01,Marketing,APAC,Pro Licence,946.57,Rep_06
+S00262,2024-06-01,Marketing,EMEA,Pro Licence,728.98,Rep_06
+S00263,2024-06-01,Marketing,EMEA,Consulting,2131.1,Rep_06
+S00264,2024-07-01,Sales,North America,Training,545.14,Rep_11
+S00265,2024-07-01,Sales,APAC,Support Pack,342.69,Rep_02
+S00266,2024-07-01,Sales,North America,Pro Licence,867.11,Rep_02
+S00267,2024-07-01,Sales,EMEA,Enterprise Licence,4000.54,Rep_06
+S00268,2024-07-01,Sales,North America,Enterprise Licence,5176.68,Rep_03
+S00269,2024-07-01,Sales,APAC,Consulting,2063.41,Rep_07
+S00270,2024-07-01,Sales,North America,Enterprise Licence,5151.23,Rep_06
+S00271,2024-07-01,Sales,EMEA,Support Pack,275.02,Rep_08
+S00272,2024-07-01,Sales,APAC,Enterprise Licence,4091.91,Rep_10
+S00273,2024-07-01,Sales,North America,Pro Licence,863.79,Rep_01
+S00274,2024-07-01,Sales,EMEA,Support Pack,358.64,Rep_03
+S00275,2024-07-01,Sales,APAC,Pro Licence,718.33,Rep_06
+S00276,2024-07-01,Sales,EMEA,Consulting,2069.34,Rep_04
+S00277,2024-07-01,Sales,EMEA,Pro Licence,749.55,Rep_02
+S00278,2024-07-01,Sales,APAC,Consulting,1934.62,Rep_03
+S00279,2024-07-01,Sales,APAC,Pro Licence,858.39,Rep_04
+S00280,2024-07-01,Sales,EMEA,Support Pack,306.41,Rep_03
+S00281,2024-07-01,Sales,North America,Consulting,2515.36,Rep_04
+S00282,2024-07-01,Sales,EMEA,Training,681.18,Rep_05
+S00283,2024-07-01,Sales,North America,Training,712.28,Rep_08
+S00284,2024-07-01,Sales,EMEA,Enterprise Licence,5224.66,Rep_09
+S00285,2024-07-01,Sales,EMEA,Pro Licence,880.17,Rep_08
+S00286,2024-07-01,Sales,APAC,Enterprise Licence,3983.21,Rep_12
+S00287,2024-07-01,Marketing,North America,Enterprise Licence,3874.31,Rep_05
+S00288,2024-07-01,Marketing,North America,Training,513.1,Rep_03
+S00289,2024-07-01,Marketing,North America,Pro Licence,749.67,Rep_02
+S00290,2024-07-01,Marketing,APAC,Pro Licence,702.11,Rep_05
+S00291,2024-07-01,Marketing,North America,Support Pack,336.82,Rep_08
+S00292,2024-07-01,Marketing,EMEA,Training,635.9,Rep_03
+S00293,2024-07-01,Marketing,EMEA,Training,551.15,Rep_06
+S00294,2024-07-01,Marketing,APAC,Pro Licence,779.25,Rep_05
+S00295,2024-07-01,Marketing,APAC,Support Pack,317.87,Rep_04
+S00296,2024-07-01,Marketing,APAC,Enterprise Licence,3895.15,Rep_06
+S00297,2024-07-01,Marketing,North America,Enterprise Licence,4789.26,Rep_05
+S00298,2024-07-01,Marketing,North America,Consulting,2190.57,Rep_02
+S00299,2024-07-01,Marketing,North America,Pro Licence,725.76,Rep_03
+S00300,2024-07-01,Marketing,APAC,Enterprise Licence,4030.33,Rep_07
+S00301,2024-07-01,Marketing,EMEA,Pro Licence,844.63,Rep_02
+S00302,2024-07-01,Marketing,APAC,Enterprise Licence,4153.97,Rep_09
+S00303,2024-08-01,Sales,APAC,Consulting,2209.32,Rep_08
+S00304,2024-08-01,Sales,APAC,Consulting,2078.58,Rep_05
+S00305,2024-08-01,Sales,APAC,Consulting,2209.8,Rep_12
+S00306,2024-08-01,Sales,EMEA,Training,622.83,Rep_04
+S00307,2024-08-01,Sales,North America,Consulting,2338.08,Rep_03
+S00308,2024-08-01,Sales,APAC,Pro Licence,923.13,Rep_02
+S00309,2024-08-01,Sales,APAC,Enterprise Licence,4773.59,Rep_03
+S00310,2024-08-01,Sales,APAC,Consulting,2320.89,Rep_05
+S00311,2024-08-01,Sales,North America,Pro Licence,758.97,Rep_11
+S00312,2024-08-01,Sales,APAC,Support Pack,347.21,Rep_01
+S00313,2024-08-01,Sales,APAC,Pro Licence,848.09,Rep_12
+S00314,2024-08-01,Sales,North America,Support Pack,292.93,Rep_11
+S00315,2024-08-01,Sales,EMEA,Training,583.29,Rep_03
+S00316,2024-08-01,Sales,North America,Support Pack,294.12,Rep_04
+S00317,2024-08-01,Sales,APAC,Support Pack,284.2,Rep_09
+S00318,2024-08-01,Marketing,North America,Training,656.63,Rep_08
+S00319,2024-08-01,Marketing,EMEA,Support Pack,323.04,Rep_03
+S00320,2024-08-01,Marketing,EMEA,Enterprise Licence,5282.21,Rep_01
+S00321,2024-08-01,Marketing,North America,Consulting,2223.64,Rep_06
+S00322,2024-08-01,Marketing,EMEA,Pro Licence,895.79,Rep_03
+S00323,2024-08-01,Marketing,APAC,Consulting,2283.24,Rep_02
+S00324,2024-08-01,Marketing,APAC,Enterprise Licence,4437.88,Rep_10
+S00325,2024-08-01,Marketing,EMEA,Consulting,2009.9,Rep_04
+S00326,2024-08-01,Marketing,APAC,Enterprise Licence,5128.52,Rep_02
+S00327,2024-08-01,Marketing,EMEA,Training,531.97,Rep_05
+S00328,2024-08-01,Marketing,EMEA,Consulting,2596.03,Rep_10
+S00329,2024-08-01,Marketing,North America,Consulting,2441.29,Rep_10
+S00330,2024-08-01,Marketing,APAC,Pro Licence,807.4,Rep_10
+S00331,2024-08-01,Marketing,EMEA,Support Pack,280.65,Rep_02
+S00332,2024-08-01,Marketing,North America,Pro Licence,860.1,Rep_03
+S00333,2024-08-01,Marketing,APAC,Enterprise Licence,4937.36,Rep_04
+S00334,2024-08-01,Marketing,North America,Enterprise Licence,4716.79,Rep_05
+S00335,2024-08-01,Marketing,APAC,Enterprise Licence,4427.9,Rep_08
+S00336,2024-09-01,Sales,APAC,Pro Licence,729.41,Rep_02
+S00337,2024-09-01,Sales,APAC,Pro Licence,786.83,Rep_07
+S00338,2024-09-01,Sales,APAC,Consulting,1982.85,Rep_07
+S00339,2024-09-01,Sales,North America,Support Pack,340.02,Rep_02
+S00340,2024-09-01,Sales,North America,Support Pack,337.41,Rep_04
+S00341,2024-09-01,Sales,North America,Consulting,2585.05,Rep_07
+S00342,2024-09-01,Sales,EMEA,Enterprise Licence,4632.33,Rep_04
+S00343,2024-09-01,Sales,EMEA,Consulting,2481.05,Rep_10
+S00344,2024-09-01,Sales,APAC,Training,698.41,Rep_06
+S00345,2024-09-01,Sales,APAC,Enterprise Licence,4531.54,Rep_04
+S00346,2024-09-01,Sales,EMEA,Enterprise Licence,4467.67,Rep_05
+S00347,2024-09-01,Sales,EMEA,Support Pack,327.91,Rep_02
+S00348,2024-09-01,Sales,North America,Consulting,2266.42,Rep_08
+S00349,2024-09-01,Sales,North America,Consulting,2392.04,Rep_08
+S00350,2024-09-01,Sales,APAC,Training,621.61,Rep_04
+S00351,2024-09-01,Sales,APAC,Pro Licence,803.66,Rep_07
+S00352,2024-09-01,Sales,North America,Training,513.88,Rep_02
+S00353,2024-09-01,Sales,EMEA,Enterprise Licence,4664.15,Rep_03
+S00354,2024-09-01,Sales,EMEA,Enterprise Licence,4846.71,Rep_07
+S00355,2024-09-01,Sales,APAC,Support Pack,328.17,Rep_10
+S00356,2024-09-01,Sales,North America,Training,516.7,Rep_07
+S00357,2024-09-01,Sales,APAC,Consulting,2180.96,Rep_03
+S00358,2024-09-01,Sales,APAC,Pro Licence,930.86,Rep_06
+S00359,2024-09-01,Marketing,North America,Support Pack,293.26,Rep_08
+S00360,2024-09-01,Marketing,APAC,Support Pack,303.28,Rep_07
+S00361,2024-09-01,Marketing,North America,Enterprise Licence,5294.57,Rep_02
+S00362,2024-09-01,Marketing,APAC,Consulting,2264.83,Rep_12
+S00363,2024-09-01,Marketing,EMEA,Support Pack,307.6,Rep_08
+S00364,2024-09-01,Marketing,APAC,Pro Licence,918.81,Rep_01
+S00365,2024-09-01,Marketing,EMEA,Training,549.09,Rep_11
+S00366,2024-09-01,Marketing,North America,Training,579.0,Rep_11
+S00367,2024-09-01,Marketing,APAC,Support Pack,315.03,Rep_10
+S00368,2024-09-01,Marketing,North America,Consulting,2432.35,Rep_04
+S00369,2024-09-01,Marketing,EMEA,Consulting,2540.43,Rep_09
+S00370,2024-09-01,Marketing,APAC,Enterprise Licence,4166.18,Rep_08
+S00371,2024-09-01,Marketing,APAC,Support Pack,267.31,Rep_02
+S00372,2024-09-01,Marketing,APAC,Training,719.8,Rep_12
+S00373,2024-09-01,Marketing,North America,Consulting,2616.69,Rep_09
+S00374,2024-09-01,Marketing,North America,Enterprise Licence,4443.08,Rep_05
+S00375,2024-09-01,Marketing,North America,Enterprise Licence,4833.1,Rep_05
+S00376,2024-09-01,Marketing,North America,Support Pack,291.46,Rep_07
+S00377,2024-09-01,Marketing,EMEA,Training,628.95,Rep_02
+S00378,2024-09-01,Marketing,APAC,Consulting,2254.72,Rep_12
+S00379,2024-09-01,Marketing,North America,Pro Licence,868.68,Rep_11
+S00380,2024-10-01,Sales,APAC,Support Pack,256.16,Rep_03
+S00381,2024-10-01,Sales,EMEA,Training,617.69,Rep_09
+S00382,2024-10-01,Sales,EMEA,Training,674.34,Rep_12
+S00383,2024-10-01,Sales,APAC,Support Pack,346.36,Rep_02
+S00384,2024-10-01,Sales,North America,Support Pack,315.66,Rep_10
+S00385,2024-10-01,Sales,North America,Enterprise Licence,5025.69,Rep_09
+S00386,2024-10-01,Sales,EMEA,Support Pack,297.1,Rep_12
+S00387,2024-10-01,Sales,North America,Support Pack,348.16,Rep_12
+S00388,2024-10-01,Sales,North America,Pro Licence,748.54,Rep_05
+S00389,2024-10-01,Sales,APAC,Pro Licence,828.95,Rep_07
+S00390,2024-10-01,Sales,APAC,Consulting,1951.33,Rep_02
+S00391,2024-10-01,Sales,APAC,Training,556.81,Rep_03
+S00392,2024-10-01,Sales,EMEA,Support Pack,327.13,Rep_09
+S00393,2024-10-01,Sales,EMEA,Support Pack,347.79,Rep_02
+S00394,2024-10-01,Sales,APAC,Enterprise Licence,5210.2,Rep_08
+S00395,2024-10-01,Sales,APAC,Enterprise Licence,4366.43,Rep_09
+S00396,2024-10-01,Sales,EMEA,Consulting,2077.44,Rep_11
+S00397,2024-10-01,Sales,North America,Pro Licence,848.33,Rep_10
+S00398,2024-10-01,Sales,North America,Pro Licence,698.86,Rep_06
+S00399,2024-10-01,Marketing,APAC,Consulting,2037.07,Rep_11
+S00400,2024-10-01,Marketing,North America,Training,657.73,Rep_04
+S00401,2024-10-01,Marketing,EMEA,Training,636.86,Rep_08
+S00402,2024-10-01,Marketing,APAC,Pro Licence,680.24,Rep_01
+S00403,2024-10-01,Marketing,North America,Support Pack,296.37,Rep_05
+S00404,2024-10-01,Marketing,North America,Support Pack,331.1,Rep_10
+S00405,2024-10-01,Marketing,APAC,Pro Licence,699.76,Rep_06
+S00406,2024-10-01,Marketing,North America,Consulting,2520.75,Rep_04
+S00407,2024-10-01,Marketing,North America,Training,710.21,Rep_01
+S00408,2024-10-01,Marketing,North America,Consulting,1905.57,Rep_06
+S00409,2024-10-01,Marketing,EMEA,Pro Licence,947.65,Rep_05
+S00410,2024-10-01,Marketing,North America,Support Pack,275.23,Rep_07
+S00411,2024-10-01,Marketing,APAC,Enterprise Licence,4993.57,Rep_05
+S00412,2024-10-01,Marketing,North America,Enterprise Licence,5225.75,Rep_06
+S00413,2024-10-01,Marketing,North America,Pro Licence,680.49,Rep_02
+S00414,2024-10-01,Marketing,North America,Consulting,2392.39,Rep_11
+S00415,2024-10-01,Marketing,APAC,Training,548.27,Rep_10
+S00416,2024-10-01,Marketing,APAC,Pro Licence,910.06,Rep_04
+S00417,2024-10-01,Marketing,APAC,Support Pack,301.37,Rep_07
+S00418,2024-10-01,Marketing,North America,Enterprise Licence,4227.99,Rep_08
+S00419,2024-10-01,Marketing,EMEA,Support Pack,295.21,Rep_06
+S00420,2024-10-01,Marketing,APAC,Training,689.09,Rep_10
+S00421,2024-10-01,Marketing,EMEA,Consulting,2039.4,Rep_12
+S00422,2024-10-01,Marketing,North America,Consulting,1977.12,Rep_10
+S00423,2024-10-01,Marketing,APAC,Consulting,2191.96,Rep_05
+S00424,2024-10-01,Marketing,EMEA,Training,619.58,Rep_05
+S00425,2024-10-01,Marketing,North America,Support Pack,276.33,Rep_05
+S00426,2024-10-01,Marketing,EMEA,Pro Licence,763.3,Rep_07
+S00427,2024-10-01,Marketing,EMEA,Consulting,2019.04,Rep_02
+S00428,2024-11-01,Sales,EMEA,Enterprise Licence,4440.49,Rep_10
+S00429,2024-11-01,Sales,North America,Training,558.62,Rep_09
+S00430,2024-11-01,Sales,APAC,Training,632.58,Rep_10
+S00431,2024-11-01,Sales,North America,Enterprise Licence,3879.31,Rep_06
+S00432,2024-11-01,Sales,APAC,Training,619.72,Rep_05
+S00433,2024-11-01,Sales,APAC,Enterprise Licence,4905.09,Rep_06
+S00434,2024-11-01,Sales,North America,Consulting,2504.66,Rep_02
+S00435,2024-11-01,Sales,North America,Pro Licence,808.98,Rep_09
+S00436,2024-11-01,Sales,North America,Enterprise Licence,4860.14,Rep_03
+S00437,2024-11-01,Sales,APAC,Consulting,2280.1,Rep_04
+S00438,2024-11-01,Sales,North America,Support Pack,270.77,Rep_01
+S00439,2024-11-01,Sales,North America,Support Pack,290.58,Rep_02
+S00440,2024-11-01,Sales,APAC,Enterprise Licence,4661.22,Rep_05
+S00441,2024-11-01,Sales,APAC,Training,701.7,Rep_04
+S00442,2024-11-01,Sales,EMEA,Support Pack,285.33,Rep_09
+S00443,2024-11-01,Sales,APAC,Pro Licence,840.45,Rep_02
+S00444,2024-11-01,Sales,EMEA,Support Pack,319.79,Rep_09
+S00445,2024-11-01,Sales,North America,Pro Licence,912.85,Rep_03
+S00446,2024-11-01,Sales,North America,Training,607.85,Rep_07
+S00447,2024-11-01,Sales,EMEA,Enterprise Licence,4581.98,Rep_06
+S00448,2024-11-01,Sales,EMEA,Training,637.99,Rep_04
+S00449,2024-11-01,Sales,North America,Consulting,2241.72,Rep_02
+S00450,2024-11-01,Sales,North America,Consulting,2378.51,Rep_08
+S00451,2024-11-01,Sales,EMEA,Support Pack,272.78,Rep_09
+S00452,2024-11-01,Sales,APAC,Training,534.63,Rep_05
+S00453,2024-11-01,Sales,North America,Pro Licence,680.03,Rep_10
+S00454,2024-11-01,Sales,EMEA,Pro Licence,694.62,Rep_05
+S00455,2024-11-01,Marketing,APAC,Training,535.93,Rep_03
+S00456,2024-11-01,Marketing,EMEA,Training,675.67,Rep_08
+S00457,2024-11-01,Marketing,APAC,Enterprise Licence,5142.13,Rep_01
+S00458,2024-11-01,Marketing,EMEA,Training,510.17,Rep_01
+S00459,2024-11-01,Marketing,North America,Pro Licence,693.62,Rep_01
+S00460,2024-11-01,Marketing,EMEA,Training,630.54,Rep_04
+S00461,2024-11-01,Marketing,APAC,Enterprise Licence,4835.22,Rep_09
+S00462,2024-11-01,Marketing,North America,Support Pack,346.58,Rep_09
+S00463,2024-11-01,Marketing,North America,Support Pack,329.6,Rep_06
+S00464,2024-11-01,Marketing,APAC,Enterprise Licence,4389.46,Rep_12
+S00465,2024-11-01,Marketing,APAC,Pro Licence,805.11,Rep_11
+S00466,2024-11-01,Marketing,North America,Consulting,2009.68,Rep_02
+S00467,2024-11-01,Marketing,North America,Pro Licence,789.91,Rep_12
+S00468,2024-11-01,Marketing,EMEA,Pro Licence,925.65,Rep_07
+S00469,2024-11-01,Marketing,EMEA,Enterprise Licence,5375.64,Rep_06
+S00470,2024-11-01,Marketing,North America,Pro Licence,727.25,Rep_10
+S00471,2024-11-01,Marketing,North America,Training,674.11,Rep_10
+S00472,2024-11-01,Marketing,APAC,Consulting,2406.73,Rep_10
+S00473,2024-11-01,Marketing,APAC,Support Pack,321.76,Rep_01
+S00474,2024-11-01,Marketing,EMEA,Pro Licence,722.92,Rep_05
+S00475,2024-11-01,Marketing,North America,Enterprise Licence,5030.37,Rep_02
+S00476,2024-11-01,Marketing,EMEA,Enterprise Licence,4914.49,Rep_12
+S00477,2024-11-01,Marketing,APAC,Support Pack,354.46,Rep_09
+S00478,2024-11-01,Marketing,EMEA,Enterprise Licence,5274.74,Rep_12
+S00479,2024-11-01,Marketing,North America,Consulting,2595.57,Rep_09
+S00480,2024-12-01,Sales,EMEA,Training,573.61,Rep_01
+S00481,2024-12-01,Sales,North America,Training,627.3,Rep_09
+S00482,2024-12-01,Sales,North America,Training,592.88,Rep_02
+S00483,2024-12-01,Sales,APAC,Enterprise Licence,4286.65,Rep_07
+S00484,2024-12-01,Sales,North America,Consulting,2310.56,Rep_04
+S00485,2024-12-01,Sales,North America,Support Pack,297.19,Rep_02
+S00486,2024-12-01,Sales,APAC,Support Pack,278.92,Rep_04
+S00487,2024-12-01,Sales,APAC,Consulting,2173.05,Rep_08
+S00488,2024-12-01,Sales,EMEA,Consulting,2567.9,Rep_01
+S00489,2024-12-01,Sales,EMEA,Consulting,2484.73,Rep_04
+S00490,2024-12-01,Sales,North America,Pro Licence,711.94,Rep_01
+S00491,2024-12-01,Sales,EMEA,Consulting,2114.96,Rep_12
+S00492,2024-12-01,Sales,North America,Enterprise Licence,4219.18,Rep_08
+S00493,2024-12-01,Sales,APAC,Enterprise Licence,3911.72,Rep_12
+S00494,2024-12-01,Sales,APAC,Enterprise Licence,4500.74,Rep_04
+S00495,2024-12-01,Sales,APAC,Training,582.74,Rep_07
+S00496,2024-12-01,Sales,North America,Support Pack,307.67,Rep_12
+S00497,2024-12-01,Sales,North America,Enterprise Licence,5257.08,Rep_01
+S00498,2024-12-01,Sales,APAC,Support Pack,306.4,Rep_05
+S00499,2024-12-01,Marketing,EMEA,Consulting,2055.74,Rep_11
+S00500,2024-12-01,Marketing,APAC,Pro Licence,834.04,Rep_04
+S00501,2024-12-01,Marketing,North America,Training,561.68,Rep_08
+S00502,2024-12-01,Marketing,North America,Enterprise Licence,4661.27,Rep_02
+S00503,2024-12-01,Marketing,APAC,Enterprise Licence,4949.54,Rep_08
+S00504,2024-12-01,Marketing,North America,Pro Licence,916.44,Rep_10
+S00505,2024-12-01,Marketing,North America,Support Pack,292.41,Rep_02
+S00506,2024-12-01,Marketing,North America,Enterprise Licence,4342.59,Rep_12
+S00507,2024-12-01,Marketing,North America,Training,603.85,Rep_12
+S00508,2024-12-01,Marketing,EMEA,Training,690.08,Rep_07
+S00509,2024-12-01,Marketing,APAC,Training,533.31,Rep_02
+S00510,2024-12-01,Marketing,APAC,Enterprise Licence,3940.99,Rep_11
+S00511,2024-12-01,Marketing,APAC,Consulting,1978.48,Rep_06
+S00512,2024-12-01,Marketing,APAC,Consulting,2614.03,Rep_06
+S00513,2024-12-01,Marketing,North America,Pro Licence,776.23,Rep_09
+S00514,2024-12-01,Marketing,North America,Enterprise Licence,4202.79,Rep_05
+S00515,2024-12-01,Marketing,APAC,Training,635.96,Rep_07
+S00516,2024-12-01,Marketing,EMEA,Enterprise Licence,4491.4,Rep_10
